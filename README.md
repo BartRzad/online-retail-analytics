@@ -1,7 +1,7 @@
-### online-retail-analytics
+# online-retail-analytics
 Private end to end project about the e-commerce
 
-### File Excel
+# File Excel
 
 Below we can find information about the raw data
 
@@ -20,10 +20,10 @@ Below we can find information about the raw data
 
 ## Additional information
 
-# Description of the data 
+### Description of the data 
 
 ![alt text](image-1.png)
 
-# Sample of data
+### Sample of data
 
 ![alt text](image-2.png)
